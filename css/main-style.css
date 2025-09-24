@@ -42,7 +42,7 @@ html {
     padding: 24px;
     background-color: var(--white-color);
     border: 1px solid var(--gray-color-950);
-    box-shadow: 5px 5px 0 var(--gray-color-950);
+    box-shadow: 7px 7px 0 var(--gray-color-950);
     display: flex;
     gap: 24px;
     justify-content: space-between;
